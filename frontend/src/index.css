@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-twitter-blue: #1DA1F2;
+  --color-twitter-dark: #15202b;
+  --color-twitter-darker: #000000;
+  --color-twitter-border: #38444d;
+  --color-twitter-textHover: #1a91da;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased selection:bg-twitter-blue selection:text-white;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}

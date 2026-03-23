@@ -1,0 +1,23 @@
+{
+  "name": "twitter-mern",
+  "version": "1.0.0",
+  "description": "Twitter Clone built with MERN Stack",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run start --prefix backend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm install --prefix frontend && npm run build --prefix frontend && npm install --prefix backend",
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend"
+  },
+  "keywords": [
+    "mern",
+    "twitter",
+    "clone",
+    "render"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
